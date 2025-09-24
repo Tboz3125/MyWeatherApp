@@ -8,87 +8,99 @@
   <style>
     body {
       font-family: 'Roboto', sans-serif;
-      background-color: #e6f7ff;
-      color: #333;
+      background: linear-gradient(135deg, #6dd5ed, #2193b0);
       margin: 0;
       padding: 0;
       display: flex;
       justify-content: center;
       align-items: center;
       height: 100vh;
-      background-image: url(./pictures/ef5abe61-e1f9-4fe1-8f96-e593cf8c4d71.png);
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
     }
 
     .container {
-      background-color: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
       padding: 40px;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
       width: 100%;
-      max-width: 500px;
+      max-width: 450px;
       text-align: center;
+      animation: fadeIn 1s ease;
     }
 
     h1 {
       font-size: 2.5rem;
-      color: #007bff;
+      color: #fff;
       margin-bottom: 20px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
     }
 
     h2 {
-      color: #444;
+      color: #f1f1f1;
+      margin-bottom: 15px;
     }
 
     input {
       padding: 12px;
       margin: 10px 0;
-      width: 80%;
-      border: 2px solid #007bff;
+      width: 85%;
+      border: none;
       border-radius: 8px;
       font-size: 1rem;
       outline: none;
+      background: rgba(255,255,255,0.8);
+      transition: all 0.3s ease;
     }
 
     input:focus {
-      border-color: #0056b3;
+      background: rgba(255,255,255,1);
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
     }
 
     button {
       padding: 12px 20px;
-      background-color: #007bff;
+      margin-top: 10px;
+      background: linear-gradient(135deg, #007bff, #00d4ff);
       color: white;
       border: none;
       border-radius: 8px;
       font-size: 1rem;
       cursor: pointer;
-      transition: all 0.3s ease;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
     }
 
     button:hover {
-      background-color: #0056b3;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
     }
 
     .weather-info {
       margin-top: 20px;
-      font-size: 1.2rem;
-      color: #333;
+      font-size: 1.1rem;
+      color: #fff;
+      background: rgba(0,0,0,0.2);
+      padding: 15px;
+      border-radius: 12px;
     }
 
     .weather-info p {
-      margin: 5px 0;
+      margin: 8px 0;
     }
 
     .links {
       margin-top: 20px;
       font-size: 0.9rem;
+      color: #eee;
     }
 
     .links a {
-      color: #007bff;
+      color: #ffeb3b;
       text-decoration: none;
+      font-weight: bold;
     }
 
     .links a:hover {
@@ -108,11 +120,17 @@
         width: 100%;
       }
     }
+
+    /* Smooth fade animation */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
   </style>
 </head>
 <body>
   <div class="container" id="auth">
-    <h1>Weather App</h1>
+    <h1>☁️ Weather App</h1>
 
     <!-- Sign Up Form -->
     <div id="signup-form">

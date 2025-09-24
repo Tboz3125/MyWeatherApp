@@ -1,4 +1,4 @@
-const API_KEY = '1fccc052cc5e4166af6191151251809'; 
+const API_KEY = '5be3ba4ccb414d08817163915252409'; 
 const WEATHER_API_URL = 'https://api.weatherapi.com/v1/current.json';
 
 // Check if user is logged in
